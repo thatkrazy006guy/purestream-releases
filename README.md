@@ -1,5 +1,14 @@
 # PureStream — Clean Streaming Content Filter for Android TV
 
+<!-- SCREENSHOTS_START -->
+
+<p align="center">
+  <img src="./screenshots/01_purestream_tv_dashboard.png" alt="PureStream TV Dashboard" width="760" />
+  <img src="./screenshots/03_purestream_tv_audio_sync.png" alt="PureStream TV Audio Sync" width="760" />
+</p>
+
+<!-- SCREENSHOTS_END -->
+
 **Official verified APK releases for NVIDIA Shield & Android TV** (binaries & OTA manifests only).
 
 - **Website & Setup Guide:** https://purestream.puredata.workers.dev/
