@@ -6,5 +6,7 @@
   "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.57/PureStream.apk",
   "sha256": "c2e33eafcebe3689ca806c06ae2aa5f30e99862ee2f45908b819a27295648ed1",
   "size_bytes": 25925921,
-  "release_notes": "Added automatic Kodi JSON-RPC TV show/season/episode detection (Player.GetItem + GetInfoLabels) so Kodi TV shows match cleanly even when Android MediaSession omits the series name; throttled Kodi local clock polling to 3s for lower overhead."
+  "release_notes": "Added automatic Kodi JSON-RPC TV show/season/episode detection (Player.GetItem + GetInfoLabels) so Kodi TV shows match cleanly even when Android MediaSession omits the series name; throttled Kodi local clock polling to 3s for lower overhead.",
+  "primary_api_base": "https://purestream-edge.puredata.workers.dev",
+  "fallback_api_base": "https://purestream-filters.onrender.com"
 }
